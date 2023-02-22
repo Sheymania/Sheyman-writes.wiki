@@ -7,7 +7,7 @@ Here is my text
 | Cara | She is lovely | 
 
 ## Heading 2
-[ Lovers image ](https://github.com/Sheymania/Sheyman-writes/blob/8f231bbf57fded069ac97ea1b61054d3f67689d0/dc114d34eeeaca0cb365acb6d0ca9d20.jpg)
+![ Lovers image ](https://github.com/Sheymania/Sheyman-writes/blob/8f231bbf57fded069ac97ea1b61054d3f67689d0/dc114d34eeeaca0cb365acb6d0ca9d20.jpg)
 
 ### Heading 3
 
