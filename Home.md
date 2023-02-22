@@ -7,6 +7,7 @@ Here is my text
 | Cara | She is lovely | 
 
 ## Heading 2
+[ Lovers image ] (
 
 ### Heading 3
 
