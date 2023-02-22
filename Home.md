@@ -11,4 +11,6 @@ Here is my text
 
 ### Heading 3
 
+[ oluwaseyiayomitan78@gmail.com ](mailto:oluwaseyiayomitan78@gmail.com)
+
 Welcome to the Sheyman-writes wiki!
