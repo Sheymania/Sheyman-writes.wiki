@@ -1,7 +1,13 @@
-Heading 1
+# Heading 1
+Here is my text
 
-Heading 2
+| Information type | Description |
+--- | ---
+ | Sheyman | He is the best | 
+| Cara | She is lovely | 
 
-Heading 3
+## Heading 2
+
+### Heading 3
 
 Welcome to the Sheyman-writes wiki!
